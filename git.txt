@@ -1,0 +1,19 @@
+- Source control :
+	-change , what, who, when
+	-syn, TFS, Git
+- Git
+	- Instillation
+	- git init -We initializes a folder a git repository
+	- git config - who part
+		- git config user .email
+		- git config user .name
+	- any change (file add, delete, text content change) in that folder (git repo) 
+		- git add -- all : staging changes for commit
+		- git commit -m "short which describe the change" 
+		
+- class work 
+	- add Fwu.txt to the repo and stage and commit the changes
+	- add another image file fwu.png to the repo and commit
+- GitHub
+- Web basic
+- Static site 
